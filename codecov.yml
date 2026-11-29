@@ -1,0 +1,12 @@
+#
+# This source file is part of the Stanford Spezi open source project
+#
+# SPDX-FileCopyrightText: 2026 Stanford University and the project authors (see CONTRIBUTORS.md)
+#
+# SPDX-License-Identifier: MIT
+#
+
+# The UI test plan collects coverage for all targets (Xcode 27 records no coverage when it is limited to the package targets),
+# so we exclude the test app and the tests themselves from the report.
+ignore:
+  - "Tests/**"
