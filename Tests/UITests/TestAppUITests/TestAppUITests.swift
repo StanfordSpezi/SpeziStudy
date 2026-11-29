@@ -29,9 +29,7 @@ class TestAppUITests: XCTestCase {
         
         // enroll into version 1 of the study
         app.buttons["Enroll in TestStudy (v1)"].tap()
-        if app.navigationBars["Health Access"].waitForExistence(timeout: 5) {
-            try app.handleHealthKitAuthorization()
-        }
+        app.handleHealthKitAuthorization()
         
         XCTAssert(app.staticTexts["TestStudy"].waitForExistence(timeout: 1))
         XCTAssert(app.staticTexts["Study ID, 885099E4-6318-43CC-BFF1-7D7FAD1968F6"].waitForExistence(timeout: 1))
