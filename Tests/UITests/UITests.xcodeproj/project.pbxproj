@@ -698,7 +698,7 @@
 			repositoryURL = "https://github.com/StanfordBDHG/XCTHealthKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.1.5;
+				minimumVersion = 1.2.8;
 			};
 		};
 		802778102D9BFE1A003D7436 /* XCRemoteSwiftPackageReference "SpeziViews" */ = {
